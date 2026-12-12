@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lynverix/paroxysm/main/assets/paroxysm/paroxysm_darkmode_logo.png">
+    <img src="https://raw.githubusercontent.com/lynverix/paroxysm/main/assets/paroxysm/paroxysm_lightmode_logo.png" alt="paroxysm" width="420">
+  </picture>
+</p>
+
 # paroxysm-static-svg
 
 The files you need to run [paroxysm](https://github.com/lynverix/paroxysm) from your own computer. There's nothing to install and nothing special about them.
