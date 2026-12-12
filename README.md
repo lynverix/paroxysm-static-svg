@@ -1,0 +1,10 @@
+# paroxysm-static-svg
+
+The files you need to run [paroxysm](https://github.com/lynverix/paroxysm) from your own computer. There's nothing to install and nothing special about them.
+
+1. Download [`index.svg`](https://github.com/lynverix/paroxysm-static-svg/blob/main/index.svg) (or [`index.html`](https://github.com/lynverix/paroxysm-static-svg/blob/main/index.html), they do the same thing). On the file's page, click the download button ("Download raw file").
+2. Open it in Chrome.
+
+The file finds a jsDelivr server and loads paroxysm from it. The first open takes a few seconds while paroxysm downloads; after that it starts almost straight away and keeps itself up to date. Your bookmarks and settings stay in your browser.
+
+Want paroxysm on a link instead? See [paroxysm-deploy](https://github.com/lynverix/paroxysm-deploy).
